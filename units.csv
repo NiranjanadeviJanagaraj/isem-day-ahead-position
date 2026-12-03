@@ -1,0 +1,7 @@
+unit_id,asset,zone,unit_name,technology,efficiency,min_stable_fraction,start_cost_eur,min_up_hours,vom_eur_mwh,fallback_max_mw
+GU_400530,Tynagh,ROI-DA,TYC,CCGT,0.50,0.45,35000,4,3.0,404
+GU_503720,Ballylumford,NI-DA,BPS CCGT 1,CCGT,0.49,0.50,25000,4,3.0,247
+GU_503730,Ballylumford,NI-DA,BPS CCGT 2,CCGT,0.49,0.50,25000,4,3.0,247
+GU_503740,Ballylumford,NI-DA,BPS gas unit,Gas unit,0.40,0.50,8000,2,4.0,101
+GU_504110,Kilroot,NI-DA,KGT6,Flexible gas unit,0.39,0.30,4000,1,5.0,350
+GU_504120,Kilroot,NI-DA,KGT7,Flexible gas unit,0.39,0.30,4000,1,5.0,350

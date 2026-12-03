@@ -1,0 +1,17 @@
+# Packages needed to run run.py.
+#
+# Set up a virtual environment and install them (Python 3.12 or newer):
+#   python -m venv .venv
+#   source .venv/bin/activate        # Windows: .venv\Scripts\activate
+#   pip install -r requirements.txt
+#
+# Then run the model:
+#   python run.py                         # latest day-ahead auction
+#   python run.py --date 2026-12-01       # a specific delivery day
+#   python run.py --carbon 82.5           # set the carbon price, EUR/t
+#
+# The dashboard is plain HTML and needs nothing extra to view.
+
+matplotlib==3.11.2   # static chart for the README
+numpy==2.5.3         # start/stop optimisation
+pandas==3.0.5        # data handling

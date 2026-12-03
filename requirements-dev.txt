@@ -1,0 +1,10 @@
+# Packages needed to run the tests, on top of requirements.txt.
+#
+# With the virtual environment active:
+#   pip install -r requirements-dev.txt
+#   pytest
+#
+# The tests run offline and do not call the SEMO or National Gas APIs.
+
+-r requirements.txt
+pytest               # test runner
