@@ -4,7 +4,7 @@ A Python tool that answers the daily question for a thermal generator in the Iri
 
 It reads the SEMOpx day-ahead auction prices, compares them with each unit's running cost, decides which units should start, and produces a dashboard of sell and buy volumes for the day. It works for any set of SEM units listed in units.csv.
 
-Example portfolio: TTEP's three all-island thermal plants (Tynagh, Ballylumford and Kilroot), with unit sizes from SEMO's public Registered Capacity report.
+Example portfolio: All-island thermal plants (Tynagh, Ballylumford and Kilroot), with unit sizes from SEMO's public Registered Capacity report.
 
 <!-- After your first run, copy output/<day>/position.png to docs/ and uncomment: ![Day-ahead price against cost, and sell volume by plant](docs/position.png) -->
 What the dashboard shows
